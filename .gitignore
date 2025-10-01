@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Course files
+course-info.yaml
+course-remote-info.yaml
+**/lesson-info.yaml
+**/task-info.yaml
+**/task-remote-info.yaml
+*.html
+
+# Test directories
+test/
+tests.py
+Zookeeper with Python/
+
